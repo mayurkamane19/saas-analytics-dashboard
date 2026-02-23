@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.vscode/
+*.db
+uploads/
+saas_app/uploads/
+saas_app/static/uploads/
+temp.csv
